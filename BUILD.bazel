@@ -1,0 +1,21 @@
+load("@bazel_skylib//rules:build_test.bzl", "build_test")
+load("//:maps.bzl", "maps_files")
+
+maps_files(
+    name = "all_maps",
+    srcs = glob(
+        ["*/**"],
+        exclude = [
+            "*/LICENSE",
+            "*/README.md",
+            ".git/**",
+            ".github/**",
+        ],
+    ),
+    visibility = ["//visibility:public"],
+)
+
+build_test(
+    name = "build_test",
+    targets = [":all_maps"],
+)

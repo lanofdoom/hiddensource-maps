@@ -1,0 +1,17 @@
+"resources"
+{
+"models/carcass.dx80.vtx" "file"
+"models/carcass.dx90.vtx" "file"
+"models/carcass.mdl" "file"
+"models/carcass.phy" "file"
+"models/carcass.sw.vtx" "file"
+"models/carcass.vvd" "file"
+"materials/decals/adrenelan1.vmt" "file"
+"materials/decals/adrenelan1.vtf" "file"
+"materials/decals/piggles.vmt" "file"
+"materials/decals/piggles.vtf" "file"
+"materials/decals/prowl.vmt" "file"
+"materials/decals/prowl.vtf" "file"
+"materials/models/cow.vmt" "file"
+"materials/models/Cow.vtf" "file"
+}
